@@ -130,7 +130,7 @@ npm start
 
 ## 7. Demonstration & API Verification
 
-- **Live Web App URL**: `https://ais-pre-nef6zr3sxfq26mxfloe6hy-89398671088.asia-east1.run.app`
+- **Live Web App URL**: `https://datalk-sql-agent.ai.studio/`
 - **GitHub Profile**: `https://github.com/Shivanipppp`
 
 ### Primary Workflows

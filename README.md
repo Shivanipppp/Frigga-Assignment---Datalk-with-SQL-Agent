@@ -100,7 +100,7 @@ Non-technical teammates and analysts frequently depend on engineers to write SQL
    ```env
    CODE0_API_KEY="your_code0_api_key"
    MONGODB_URI="mongodb+srv://<user>:<password>@cluster.mongodb.net/datalk"
-   APP_URL="http://localhost:3000"
+   APP_URL="https://datalk-sql-agent.ai.studio/"
    ```
    > **Note**: If `MONGODB_URI` is left blank, Datalk automatically falls back to persisting data locally in `data/store.json` so the application runs immediately without external database setup.
 

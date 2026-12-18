@@ -33,7 +33,7 @@ Non-technical teammates and analysts frequently depend on engineers to write SQL
 - **React.js (`react` 19, `lucide-react`, Tailwind CSS v4)**: Modular single-page workbench with custom SVG charts and responsive layout.
 - **TypeScript & Vite (`tsx`, `vite`)**: End-to-end static typing across client and server.
 - **SQL Engine (`sql.js`)**: In-process WebAssembly SQLite 3 engine executing genuine relational joins, CTEs, and aggregations.
-- **Gemini API (`@google/genai`)**: Server-side natural-language-to-SQL generation via the Interactions API.
+- **Code0 API (`@code0/ai`)**: Server-side natural-language-to-SQL generation via the Interactions API.
 
 ---
 
@@ -79,7 +79,7 @@ Non-technical teammates and analysts frequently depend on engineers to write SQL
 
 - **Node.js** v20+ (tested on Node v22)
 - **MongoDB** (local `mongod` instance or a MongoDB Atlas connection string)
-- **Gemini API Key** (for natural-language-to-SQL generation)
+- **Code0 API Key** (for natural-language-to-SQL generation)
 
 ### Installation
 
@@ -98,7 +98,7 @@ Non-technical teammates and analysts frequently depend on engineers to write SQL
    ```
    Update `.env` with your credentials:
    ```env
-   GEMINI_API_KEY="your_gemini_api_key"
+   CODE0_API_KEY="your_code0_api_key"
    MONGODB_URI="mongodb+srv://<user>:<password>@cluster.mongodb.net/datalk"
    APP_URL="http://localhost:3000"
    ```

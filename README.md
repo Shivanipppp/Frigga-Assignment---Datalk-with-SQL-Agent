@@ -44,7 +44,7 @@ Non-technical teammates and analysts frequently depend on engineers to write SQL
 ├── server/
 │   ├── db/persistence.ts           # Mongoose schemas & local JSON fallback repository
 │   ├── routes/api.ts               # REST endpoints (/api/agent/ask, /api/queries/execute, /api/schema, /api/saved, /api/history, /api/datasets/csv)
-│   ├── services/sqlAgent.ts        # Server-side @google/genai Interactions API SQL generator
+│   ├── services/sqlAgent.ts        # Server-side @code/ai Interactions API SQL generator
 │   └── sql/
 │       ├── seedData.ts             # Seeded B2B SaaS relational schema & sample records
 │       └── sqlEngine.ts            # sql.js initialization, read/write SQL validator, schema introspection, CSV ingestion

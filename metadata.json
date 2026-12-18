@@ -1,0 +1,6 @@
+{
+  "name": "Datalk — SQL Agent",
+  "description": "A natural language SQL workbench that translates plain-English questions into safe SQL, executes relational queries, visualizes results, and persists query history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
